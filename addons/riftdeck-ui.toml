@@ -1,0 +1,19 @@
+# Author-submitted entry for RiftDeck UI.
+id = "riftdeck-ui"
+name = "RiftDeck UI"
+author = "zhangqi929-sys"
+repo = "zhangqi929-sys/RiftDeckUI"
+description = "Combat HUD for Azeroth Survivors Reborn with 4 themes, boss bars, damage meter, 10-player party/raid frames and edit mode."
+category = "Combat"
+license = "MIT"
+folders = ["RiftDeckUI"]
+requires = []
+
+[source]
+type = "release"
+asset = "RiftDeckUI-v*.zip"
+
+[reborn]
+status = "untested"
+tested = ""
+notes = "Author-submitted v1.3.1 (adapted for 0.8.5): 4 themes, edit mode, boss/guardian bars, 10-player party/raid frames, 4-tab combat meter, real-time stats and EN/zhCN localization. Author confirms catalogue redistribution permission. Requires bundled AzerothSurvivorsAPI."
