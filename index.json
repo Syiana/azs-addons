@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "serial": 15,
+  "serial": 16,
   "addons": [
     {
       "id": "asr-advisor",
@@ -276,6 +276,31 @@
         "status": "untested",
         "tested": "",
         "notes": "Author-tested v0.5.1: capture current run, observed banishments preserved across reloads, improved legendary amulet identification, minimap launcher, import/export and read-only tracker. Author confirms catalogue redistribution permission. Requires bundled AzerothSurvivors and AzerothSurvivorsAPI. Game-client certification pending; no automated gameplay actions."
+      }
+    },
+    {
+      "id": "riftdeck-ui",
+      "name": "RiftDeck UI",
+      "author": "zhangqi929-sys",
+      "repo": "zhangqi929-sys/RiftDeckUI",
+      "description": "Combat HUD for Azeroth Survivors Reborn with 4 themes, boss bars, damage meter, 10-player party/raid frames and edit mode.",
+      "category": "Combat",
+      "license": "MIT",
+      "folders": [
+        "RiftDeckUI"
+      ],
+      "requires": [],
+      "interface": [
+        30300
+      ],
+      "version": "v1.4.1",
+      "asset_url": "https://github.com/zhangqi929-sys/RiftDeckUI/releases/download/v1.4.1/RiftDeckUI-v1.4.1.zip",
+      "size": 2125175,
+      "sha256": "da8110db8df7346574e34e8203eb5868ed9027f0bbc24c724448ba28ebf5ee29",
+      "reborn": {
+        "status": "untested",
+        "tested": "",
+        "notes": "Author-submitted v1.3.1 (adapted for 0.8.5): 4 themes, edit mode, boss/guardian bars, 10-player party/raid frames, 4-tab combat meter, real-time stats and EN/zhCN localization. Author confirms catalogue redistribution permission. Requires bundled AzerothSurvivorsAPI."
       }
     },
     {
