@@ -14,5 +14,5 @@ asset = "SurvivorUI-Unified-v*.zip"
 
 [reborn]
 status = "works"
-tested = "0.8.15"
+tested = "0.8.16"
 notes = "Supports Reborn with dedicated compatibility adaptations, spell and talent data, run tracking, range indicators, and nameplate functionality."
