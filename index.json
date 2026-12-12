@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "serial": 16,
+  "serial": 17,
   "addons": [
     {
       "id": "asr-advisor",
@@ -254,6 +254,31 @@
       }
     },
     {
+      "id": "bdpicker",
+      "name": "BDPicker",
+      "author": "leonlincc",
+      "repo": "leonlincc/BDPicker",
+      "description": "Card advisor and auto-picker for Azeroth Survivors Reborn: scores the 3-4 cards on hand against your own name/affix/rarity priority rules, and can auto-pick, reroll, skip and banish.",
+      "category": "Combat",
+      "license": "MIT",
+      "folders": [
+        "BDPicker"
+      ],
+      "requires": [],
+      "interface": [
+        30300
+      ],
+      "version": "v2.16.84",
+      "asset_url": "https://github.com/leonlincc/BDPicker/releases/download/v2.16.84/BDPicker-v2.16.84.zip",
+      "size": 109096,
+      "sha256": "d49e724e59abdd51ef0391c1ffd83a17f504155fac596f0fd03329a01c4bcec6",
+      "reborn": {
+        "status": "untested",
+        "tested": "",
+        "notes": "Author-tested locally: reads the game's own AZSCARDS payload (no OCR, no screen capture). Per-class build plans with ordered priority rules, target caps and a draggable panel. Optional automated actions: auto-pick spells/items, auto-reroll, auto-skip, auto-banish; step interval and minimum score configurable. Depends on bundled AzerothSurvivors. Live certification pending."
+      }
+    },
+    {
       "id": "reborn-build-planner",
       "name": "Reborn Build Planner",
       "author": "Maidenquinn / Maidenhead",
@@ -293,10 +318,10 @@
       "interface": [
         30300
       ],
-      "version": "v1.4.1",
-      "asset_url": "https://github.com/zhangqi929-sys/RiftDeckUI/releases/download/v1.4.1/RiftDeckUI-v1.4.1.zip",
-      "size": 2125175,
-      "sha256": "da8110db8df7346574e34e8203eb5868ed9027f0bbc24c724448ba28ebf5ee29",
+      "version": "v1.5.0",
+      "asset_url": "https://github.com/zhangqi929-sys/RiftDeckUI/releases/download/v1.5.0/RiftDeckUI-v1.5.0.zip",
+      "size": 2468777,
+      "sha256": "ed4ef21bcd1ea8232c26023b4356f5c1b353f9ef52d2e3001c21dde84305098c",
       "reborn": {
         "status": "untested",
         "tested": "",
