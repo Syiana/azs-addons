@@ -1,0 +1,18 @@
+id = "lairwatch"
+name = "LairWatch"
+author = "zac-omar"
+repo = "zac-omar/LairWatch"
+description = "Guardian lair spawn timers, an arrival line to each new guardian, and optional ground rings and next-spawn predictions, with a full settings window (/lairs)."
+category = "Combat"
+license = ""
+folders = ["LairWatch"]
+requires = []
+
+[source]
+type = "release"
+asset = "LairWatch-*.zip"
+
+[reborn]
+status = "untested"
+tested = ""
+notes = "Author-submitted 1.7. Uses only the official addon API; reads no game memory and sends nothing to the server. Requires the bundled AzerothSurvivorsAPI."
