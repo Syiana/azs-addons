@@ -1,0 +1,13 @@
+# Fill in the empty lines. The rules: github.com/Syiana/azs-addons#adding-an-addon
+id = "azs-addons"
+name = "azs-addons"
+author = "ttaliatovLL"
+repo = "ttaliatovLL/azs-addons"
+description = ""
+category = ""  # Unit Frames, Combat, Loot, Map or Chat
+license = ""
+folders = ["azs-addons"]
+
+[source]
+type = "release"
+asset = "azs-addons-*.zip"
