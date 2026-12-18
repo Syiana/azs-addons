@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "serial": 18,
+  "serial": 19,
   "addons": [
     {
       "id": "asr-advisor",
@@ -276,6 +276,81 @@
         "status": "untested",
         "tested": "",
         "notes": "Author-tested locally: reads the game's own AZSCARDS payload (no OCR, no screen capture). Per-class build plans with ordered priority rules, target caps and a draggable panel. Optional automated actions: auto-pick spells/items, auto-reroll, auto-skip, auto-banish; step interval and minimum score configurable. Depends on bundled AzerothSurvivors. Live certification pending."
+      }
+    },
+    {
+      "id": "diablo3ui",
+      "name": "Diablo3UI",
+      "author": "leonlincc",
+      "repo": "leonlincc/Diablo3UI",
+      "description": "Diablo 3 style HUD: health and shield orbs, a six-slot item row and a six-slot spell row, plus an experience bar, buffs and a target bar. Replaces the game's own action bar, jewelry row, player frame and target frame.",
+      "category": "Unit Frames",
+      "license": "MIT",
+      "folders": [
+        "Diablo3UI"
+      ],
+      "requires": [],
+      "interface": [
+        30300
+      ],
+      "version": "v1.0.0",
+      "asset_url": "https://github.com/leonlincc/Diablo3UI/releases/download/v1.0.0/Diablo3UI-1.0.0.zip",
+      "size": 632563,
+      "sha256": "06887a65e21aad4eb5114b6cea150b41aab2e10ac457cbbfd1ef4d54f5a2ace8",
+      "reborn": {
+        "status": "untested",
+        "tested": "",
+        "notes": "Author-submitted v1.0.0, work in progress. Health and shield orbs, item row (rings, trinkets, amulet, mount), spell row, experience bar, buffs, target bar, tooltips. Hides the game's spell bar, jewelry row, player frame and target frame; each can be turned off in Config.lua. 13 languages. Depends on bundled AzerothSurvivors and AzerothSurvivorsAPI. Live certification pending."
+      }
+    },
+    {
+      "id": "lairwatch",
+      "name": "LairWatch",
+      "author": "zac-omar",
+      "repo": "zac-omar/LairWatch",
+      "description": "Guardian lair spawn timers, an arrival line to each new guardian, and optional ground rings and next-spawn predictions, with a full settings window (/lairs).",
+      "category": "Combat",
+      "license": "",
+      "folders": [
+        "LairWatch"
+      ],
+      "requires": [],
+      "interface": [
+        30300
+      ],
+      "version": "v1.24",
+      "asset_url": "https://github.com/zac-omar/LairWatch/releases/download/v1.24/LairWatch-1.24.zip",
+      "size": 1938372,
+      "sha256": "fc1e4895f419678534c5d21b30fe131da01a2f793b3e7b490e7bd4085f8423df",
+      "reborn": {
+        "status": "untested",
+        "tested": "",
+        "notes": "Author-submitted 1.7. Uses only the official addon API; reads no game memory and sends nothing to the server. Requires the bundled AzerothSurvivorsAPI."
+      }
+    },
+    {
+      "id": "levelofcertainty",
+      "name": "LevelOfCertainty",
+      "author": "Amidamaru",
+      "repo": "shadywitme-hub/LevelOfCertainty",
+      "description": "Customizable combat HUD with damage meters, spell recommendations, nameplates, unit frames, chest tracking and encounter timers.",
+      "category": "Combat",
+      "license": "GPL-3.0",
+      "folders": [
+        "LevelOfCertainty"
+      ],
+      "requires": [],
+      "interface": [
+        11200
+      ],
+      "version": "v0.2.26-alpha",
+      "asset_url": "https://github.com/shadywitme-hub/LevelOfCertainty/releases/download/v0.2.26-alpha/LevelOfCertainty_0.2.26-alpha.zip",
+      "size": 121434,
+      "sha256": "57fb6d35bc7ba6a6d0ac6ac63d15b8f05ff8098efa95652f4c7e112f1b9e9d31",
+      "reborn": {
+        "status": "works",
+        "tested": "0.8.23",
+        "notes": "Author tested v0.2.26-alpha in-game."
       }
     },
     {
