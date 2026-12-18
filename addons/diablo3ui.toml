@@ -1,0 +1,19 @@
+# Author-submitted entry.
+id = "diablo3ui"
+name = "Diablo3UI"
+author = "leonlincc"
+repo = "leonlincc/Diablo3UI"
+description = "Diablo 3 style HUD: health and shield orbs, a six-slot item row and a six-slot spell row, plus an experience bar, buffs and a target bar. Replaces the game's own action bar, jewelry row, player frame and target frame."
+category = "Unit Frames"
+license = "MIT"
+folders = ["Diablo3UI"]
+requires = []
+
+[source]
+type = "release"
+asset = "Diablo3UI-*.zip"
+
+[reborn]
+status = "untested"
+tested = ""
+notes = "Author-submitted v1.0.0, work in progress. Health and shield orbs, item row (rings, trinkets, amulet, mount), spell row, experience bar, buffs, target bar, tooltips. Hides the game's spell bar, jewelry row, player frame and target frame; each can be turned off in Config.lua. 13 languages. Depends on bundled AzerothSurvivors and AzerothSurvivorsAPI. Live certification pending."
