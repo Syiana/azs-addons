@@ -1,0 +1,18 @@
+id = "levelofcertainty"
+name = "LevelOfCertainty"
+author = "Amidamaru"
+repo = "shadywitme-hub/LevelOfCertainty"
+description = "Customizable combat HUD with damage meters, spell recommendations, nameplates, unit frames, chest tracking and encounter timers."
+category = "Combat"
+license = "GPL-3.0"
+folders = ["LevelOfCertainty"]
+requires = []
+
+[source]
+type = "release"
+asset = "LevelOfCertainty_*.zip"
+
+[reborn]
+status = "works"
+tested = "0.8.23"
+notes = "Author tested v0.2.26-alpha in-game."
