@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "serial": 17,
+  "serial": 18,
   "addons": [
     {
       "id": "asr-advisor",
@@ -326,32 +326,6 @@
         "status": "untested",
         "tested": "",
         "notes": "Author-submitted v1.3.1 (adapted for 0.8.5): 4 themes, edit mode, boss/guardian bars, 10-player party/raid frames, 4-tab combat meter, real-time stats and EN/zhCN localization. Author confirms catalogue redistribution permission. Requires bundled AzerothSurvivorsAPI."
-      }
-    },
-    {
-      "id": "survivor-ui",
-      "name": "Survivor UI",
-      "author": "morderous",
-      "repo": "morderous/survivor-ui",
-      "description": "Unit frames, nameplates and a run tracker in the original game's look.",
-      "category": "Unit Frames",
-      "license": "GPL-3.0",
-      "folders": [
-        "SurvivorUI",
-        "SurvivorPlates"
-      ],
-      "requires": [],
-      "interface": [
-        11200
-      ],
-      "version": "v3.0.68",
-      "asset_url": "https://github.com/morderous/survivor-ui/releases/download/v3.0.68/SurvivorUI-v3.0.68.zip",
-      "size": 9557926,
-      "sha256": "089fdb20c4a386ad5de427ab39e198ea55be34b364c675edb6829d0f8f3bc316",
-      "reborn": {
-        "status": "untested",
-        "tested": "",
-        "notes": ""
       }
     }
   ]
