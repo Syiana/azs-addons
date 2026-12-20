@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "serial": 19,
+  "serial": 20,
   "addons": [
     {
       "id": "asr-advisor",
@@ -318,10 +318,10 @@
       "interface": [
         30300
       ],
-      "version": "v1.24",
-      "asset_url": "https://github.com/zac-omar/LairWatch/releases/download/v1.24/LairWatch-1.24.zip",
-      "size": 1938372,
-      "sha256": "fc1e4895f419678534c5d21b30fe131da01a2f793b3e7b490e7bd4085f8423df",
+      "version": "v1.26.01",
+      "asset_url": "https://github.com/zac-omar/LairWatch/releases/download/v1.26.01/LairWatch-1.26.01.zip",
+      "size": 1944227,
+      "sha256": "63da803d29c485a5e8a6bd0eede22861ef2f43f654589c69bf19985029b38183",
       "reborn": {
         "status": "untested",
         "tested": "",
@@ -343,10 +343,10 @@
       "interface": [
         11200
       ],
-      "version": "v0.2.26-alpha",
-      "asset_url": "https://github.com/shadywitme-hub/LevelOfCertainty/releases/download/v0.2.26-alpha/LevelOfCertainty_0.2.26-alpha.zip",
-      "size": 121434,
-      "sha256": "57fb6d35bc7ba6a6d0ac6ac63d15b8f05ff8098efa95652f4c7e112f1b9e9d31",
+      "version": "v0.2.27-alpha",
+      "asset_url": "https://github.com/shadywitme-hub/LevelOfCertainty/releases/download/v0.2.27-alpha/LevelOfCertainty_0.2.27-alpha.zip",
+      "size": 119325,
+      "sha256": "939a9ba9ce34c25483e73e5444cd3c6b6b886092f8aea72b8e219d82829d668b",
       "reborn": {
         "status": "works",
         "tested": "0.8.23",
@@ -401,6 +401,32 @@
         "status": "untested",
         "tested": "",
         "notes": "Author-submitted v1.3.1 (adapted for 0.8.5): 4 themes, edit mode, boss/guardian bars, 10-player party/raid frames, 4-tab combat meter, real-time stats and EN/zhCN localization. Author confirms catalogue redistribution permission. Requires bundled AzerothSurvivorsAPI."
+      }
+    },
+    {
+      "id": "survivor-ui-unified",
+      "name": "SurvivorUI Unified",
+      "author": "jiminee",
+      "repo": "jiminee/survivor-ui-unified",
+      "description": "SurvivorUI adapted for Reborn. A customizable interface suite with enhanced unit frames, action bars, combat information, run tracking and nameplates.",
+      "category": "Unit Frames",
+      "license": "GPL-3.0",
+      "folders": [
+        "SurvivorUI",
+        "SurvivorPlates"
+      ],
+      "requires": [],
+      "interface": [
+        11200
+      ],
+      "version": "v3.1.0",
+      "asset_url": "https://github.com/jiminee/survivor-ui-unified/releases/download/v3.1.0/SurvivorUI-Unified-v3.1.0.zip",
+      "size": 10030347,
+      "sha256": "dfdc59b14bf78eca8f79b8a48fd9a7a695278fb40a7c2475b8fa00dea1107a18",
+      "reborn": {
+        "status": "works",
+        "tested": "0.8.23",
+        "notes": "Supports Reborn with dedicated compatibility adaptations, spell and talent data, run tracking, range indicators, and nameplate functionality."
       }
     }
   ]
