@@ -1,0 +1,19 @@
+# Author-submitted entry for AZS Floating Text.
+id = "azsfloatingtext"
+name = "AZS Floating Text"
+author = "fvgref"
+repo = "fvgref/AZSFloatingText"
+description = "Floating combat text for Azeroth Survivors: self-drawn damage and healing numbers, two display modes, draggable frame and an always-on-top in-game settings panel."
+category = "Combat"
+license = "MIT"
+folders = ["AZSFloatingText"]
+requires = []
+
+[source]
+type = "release"
+asset = "AZSFloatingText-*.zip"
+
+[reborn]
+status = "works"
+tested = "0.8.23"
+notes = "Self-drawn floating damage/healing numbers fed by AzerothSurvivorsAPI AZS_GetCombatTextEvents. Two display modes, left-drag on the fixed frame, /azsct and an in-game panel whose window stays above action bars, bags and character pane."
