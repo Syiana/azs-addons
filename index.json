@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "serial": 21,
+  "serial": 22,
   "addons": [
     {
       "id": "asr-advisor",
@@ -318,10 +318,10 @@
       "interface": [
         30300
       ],
-      "version": "v1.29",
-      "asset_url": "https://github.com/zac-omar/LairWatch/releases/download/v1.29/LairWatch-1.29.zip",
-      "size": 2059435,
-      "sha256": "a80fe0a1131266e03bba68011c2f5caa1d3470aa5949678f7b5142b04a060b6f",
+      "version": "v1.30",
+      "asset_url": "https://github.com/zac-omar/LairWatch/releases/download/v1.30/LairWatch-1.30.zip",
+      "size": 2080346,
+      "sha256": "dd357ecc3b3769790d1362c9f038040b6598dadc68729da09a06b76ea740dcb9",
       "reborn": {
         "status": "untested",
         "tested": "",
