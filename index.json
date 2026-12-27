@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "serial": 21,
+  "serial": 22,
   "addons": [
     {
       "id": "asr-advisor",
@@ -318,10 +318,10 @@
       "interface": [
         30300
       ],
-      "version": "v1.29",
-      "asset_url": "https://github.com/zac-omar/LairWatch/releases/download/v1.29/LairWatch-1.29.zip",
-      "size": 2059435,
-      "sha256": "a80fe0a1131266e03bba68011c2f5caa1d3470aa5949678f7b5142b04a060b6f",
+      "version": "v1.31",
+      "asset_url": "https://github.com/zac-omar/LairWatch/releases/download/v1.31/LairWatch-1.31.zip",
+      "size": 2111158,
+      "sha256": "e943c549f85ad9ee14b30c1c34917e8735a082377c95472dff4ac574ec20d124",
       "reborn": {
         "status": "untested",
         "tested": "",
@@ -419,10 +419,10 @@
       "interface": [
         11200
       ],
-      "version": "v3.2.0",
-      "asset_url": "https://github.com/jiminee/survivor-ui-unified/releases/download/v3.2.0/SurvivorUI-Unified-v3.2.0.zip",
-      "size": 10053365,
-      "sha256": "7b22be373f68bb499b71b64cbe91bd0777d2b4898d32255aaf3eb37ab53269c9",
+      "version": "v3.3.0",
+      "asset_url": "https://github.com/jiminee/survivor-ui-unified/releases/download/v3.3.0/SurvivorUI-Unified-v3.3.0.zip",
+      "size": 10068109,
+      "sha256": "ac3328ce35fee1554f730131181bb4e9e30e6f2f5a96e26373aff8d7a980378b",
       "reborn": {
         "status": "works",
         "tested": "0.8.23",
