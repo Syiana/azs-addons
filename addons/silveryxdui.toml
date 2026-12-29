@@ -1,0 +1,13 @@
+# Fill in the empty lines. The submit workflow checks every submission as it lands.
+id = "silveryxdui"
+name = "SilveryxdUI"
+author = "silveryxd"
+repo = "silveryxd/SilveryxdUI"
+description = "Custom HUD and quality-of-life addon for Azeroth Survivors Reborn"
+category = "HUD" # HUD, Frames, Combat, Loot, Map, or Misc
+license = "MIT"
+folders = ["SilveryxdUI"]
+
+[source]
+type = "release"
+asset = "SilveryxdUI-*.zip"
